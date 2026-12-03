@@ -1,0 +1,12 @@
+# raw / large data
+*.csv
+*.xlsx
+data/
+# python & environments
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+# keep the evaluation tables
+!results_*.csv
